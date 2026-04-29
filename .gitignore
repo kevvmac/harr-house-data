@@ -1,3 +1,18 @@
+# Environment & credentials
 .env
 *.env
+profiles.yml
+.user.yml
+
+# macOS
 .DS_Store
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
