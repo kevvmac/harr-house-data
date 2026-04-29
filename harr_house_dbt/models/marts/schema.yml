@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: mart_guest_demographics
+    description: "One row per guest with age buckets, repeat guest flag, and stay history"
+  - name: mart_stays_overview
+    description: "One row per stay with guest info and time dimensions for reporting"
+  - name: mart_pre_arrival_insights
+    description: "One row per form submission joined to stay and guest context"
+  - name: mart_stay_detail
+    description: "Wide table joining all three staging models — primary Metabase source"

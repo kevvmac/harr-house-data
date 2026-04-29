@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: harr_house
+    database: harr_house
+    schema: public
+    tables:
+      - name: guests
+      - name: stays
+      - name: pre_arrival_responses
+
+models:
+  - name: stg_guests
+    description: "Cleaned guest records from the guests table"
+  - name: stg_stays
+    description: "Cleaned stay records with length of stay calculated"
+  - name: stg_pre_arrival_responses
+    description: "Cleaned pre-arrival form submissions"

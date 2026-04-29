@@ -1,0 +1,41 @@
+guest_id,first_name,last_name,email,phone,date_of_birth,nationality,preferred_language,city_of_residence,country_of_residence,created_at
+1,Santiago,Morales,santiago.morales@gmail.com,+573001234567,1988-03-12,CO,es,Bogotá,CO,2026-01-05 10:00:00+00
+2,Valentina,Ruiz,valentina.ruiz@hotmail.com,+573109876543,1995-07-22,CO,es,Medellín,CO,2026-01-08 11:00:00+00
+3,Camila,Torres,camila.torres@gmail.com,+573204567890,1990-11-30,CO,es,Cali,CO,2026-01-12 09:00:00+00
+4,Andrés,López,andres.lopez@gmail.com,+573001112233,1983-05-15,CO,es,Bogotá,CO,2026-01-15 14:00:00+00
+5,Isabella,García,isabella.garcia@yahoo.com,+573154445566,1998-09-04,CO,es,Barranquilla,CO,2026-01-18 12:00:00+00
+6,James,Mitchell,james.mitchell@gmail.com,+12125550101,1979-02-28,US,en,New York,US,2026-01-20 16:00:00+00
+7,Emily,Chen,emily.chen@outlook.com,+14155550182,1992-06-18,US,en,San Francisco,US,2026-01-22 10:00:00+00
+8,Lucas,Fernández,lucas.fernandez@gmail.com,+34911234567,1986-12-01,ES,es,Madrid,ES,2026-01-25 09:00:00+00
+9,Sofía,Ramírez,sofia.ramirez@gmail.com,+573002223344,1993-04-09,CO,es,Bogotá,CO,2026-01-28 11:00:00+00
+10,Daniel,Okonkwo,daniel.okonkwo@gmail.com,+447911123456,1987-08-17,GB,en,London,GB,2026-02-01 13:00:00+00
+11,María,Jiménez,maria.jimenez@hotmail.com,+573105556677,1991-01-25,CO,es,Bogotá,CO,2026-02-03 10:00:00+00
+12,Pierre,Dubois,pierre.dubois@gmail.com,+33612345678,1984-10-14,FR,fr,Paris,FR,2026-02-05 15:00:00+00
+13,Ana,Souza,ana.souza@gmail.com,+5511987654321,1996-03-30,BR,pt,São Paulo,BR,2026-02-08 09:00:00+00
+14,Carlos,Mendoza,carlos.mendoza@gmail.com,+573003334455,1980-07-11,CO,es,Bucaramanga,CO,2026-02-10 12:00:00+00
+15,Laura,Vargas,laura.vargas@gmail.com,+573156667788,1994-02-19,CO,es,Bogotá,CO,2026-02-12 10:00:00+00
+16,Tom,Baker,tom.baker@gmail.com,+61412345678,1977-09-23,AU,en,Sydney,AU,2026-02-14 14:00:00+00
+17,Juanita,Herrera,juanita.herrera@yahoo.com,+573204448899,1989-06-07,CO,es,Cartagena,CO,2026-02-16 11:00:00+00
+18,Marco,Rossi,marco.rossi@gmail.com,+393312345678,1985-11-28,IT,it,Rome,IT,2026-02-18 09:00:00+00
+19,Natalia,Castro,natalia.castro@gmail.com,+573001119900,1997-08-14,CO,es,Bogotá,CO,2026-02-20 13:00:00+00
+20,David,Kim,david.kim@outlook.com,+821012345678,1990-04-02,KR,ko,Seoul,KR,2026-02-22 10:00:00+00
+21,Alejandro,Pérez,alejandro.perez@gmail.com,+573107778899,1982-12-20,CO,es,Manizales,CO,2026-02-24 12:00:00+00
+22,Rachel,Thompson,rachel.thompson@gmail.com,+12025550143,1993-05-16,US,en,Washington DC,US,2026-02-26 15:00:00+00
+23,Felipe,Gómez,felipe.gomez@hotmail.com,+573002229900,1988-01-31,CO,es,Bogotá,CO,2026-03-01 10:00:00+00
+24,Lucía,Martínez,lucia.martinez@gmail.com,+573154441122,1995-10-08,CO,es,Pereira,CO,2026-03-03 11:00:00+00
+25,Björn,Lindqvist,bjorn.lindqvist@gmail.com,+46701234567,1981-07-19,SE,sv,Stockholm,SE,2026-03-05 09:00:00+00
+26,Daniela,Flores,daniela.flores@gmail.com,+573003335566,1992-03-24,CO,es,Bogotá,CO,2026-03-07 14:00:00+00
+27,Ahmed,Hassan,ahmed.hassan@gmail.com,+201012345678,1986-09-05,EG,ar,Cairo,EG,2026-03-09 10:00:00+00
+28,Paola,Ríos,paola.rios@yahoo.com,+573106669900,1990-06-13,CO,es,Bogotá,CO,2026-03-11 12:00:00+00
+29,Michael,Schwartz,michael.schwartz@gmail.com,+491512345678,1978-02-07,DE,de,Berlin,DE,2026-03-13 11:00:00+00
+30,Verónica,Salcedo,veronica.salcedo@gmail.com,+573201112233,1996-11-22,CO,es,Bogotá,CO,2026-03-15 09:00:00+00
+31,Santiago,Morales,santiago.morales@gmail.com,+573001234567,1988-03-12,CO,es,Bogotá,CO,2026-03-17 10:00:00+00
+32,James,Mitchell,james.mitchell@gmail.com,+12125550101,1979-02-28,US,en,New York,US,2026-03-19 14:00:00+00
+33,Valentina,Ruiz,valentina.ruiz@hotmail.com,+573109876543,1995-07-22,CO,es,Medellín,CO,2026-03-21 11:00:00+00
+34,Isabella,Reyes,isabella.reyes@gmail.com,+573004446677,1991-08-30,CO,es,Bogotá,CO,2026-03-23 10:00:00+00
+35,Connor,Walsh,connor.walsh@gmail.com,+353861234567,1989-04-11,IE,en,Dublin,IE,2026-03-25 13:00:00+00
+36,Mariana,Ospina,mariana.ospina@gmail.com,+573157778800,1994-01-17,CO,es,Bogotá,CO,2026-03-27 10:00:00+00
+37,Roberto,Casas,roberto.casas@hotmail.com,+573003339900,1983-06-29,CO,es,Cúcuta,CO,2026-03-29 12:00:00+00
+38,Yuki,Tanaka,yuki.tanaka@gmail.com,+819012345678,1993-12-03,JP,ja,Tokyo,JP,2026-04-01 09:00:00+00
+39,Cristina,Pardo,cristina.pardo@gmail.com,+573101114455,1987-09-16,CO,es,Bogotá,CO,2026-04-03 11:00:00+00
+40,William,Foster,william.foster@outlook.com,+13105550167,1975-03-08,US,en,Los Angeles,US,2026-04-05 14:00:00+00

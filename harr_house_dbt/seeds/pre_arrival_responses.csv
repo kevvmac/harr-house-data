@@ -1,0 +1,50 @@
+response_id,stay_id,purpose_of_travel,celebration_type,event_type,sport_type,group_type,how_heard,special_requests,submitted_language,submitted_at
+1,1,leisure,,,,,booking_com,,es,2026-01-05 12:00:00+00
+2,2,leisure,,,,,booking_com,,es,2026-01-08 13:00:00+00
+3,3,business,,,,,google,,es,2026-01-12 10:00:00+00
+4,4,celebration,anniversary,,,couple,booking_com,Late check-out if possible,es,2026-01-15 15:00:00+00
+5,5,leisure,,,,,expedia,,es,2026-01-18 13:00:00+00
+6,6,leisure,,,,,booking_com,Quiet room preferred,en,2026-01-20 17:00:00+00
+7,7,business,,,,,booking_com,,en,2026-01-22 11:00:00+00
+8,8,leisure,,,,,word_of_mouth,,es,2026-01-25 10:00:00+00
+9,9,visiting_family,,,,,google,,es,2026-01-28 12:00:00+00
+10,10,leisure,,,,,booking_com,,en,2026-02-01 14:00:00+00
+11,11,business,,,,,direct,,es,2026-02-03 11:00:00+00
+12,12,leisure,,,,,booking_com,Extra pillows please,fr,2026-02-05 16:00:00+00
+13,13,leisure,,,,,booking_com,,pt,2026-02-08 10:00:00+00
+14,14,business,,,,,travel_agent,Early check-in requested,es,2026-02-10 13:00:00+00
+15,15,celebration,birthday,,,,booking_com,Birthday cake if available,es,2026-02-12 11:00:00+00
+16,16,leisure,,,,,expedia,,en,2026-02-14 15:00:00+00
+17,17,visiting_family,,,,,booking_com,,es,2026-02-16 12:00:00+00
+18,18,leisure,,,,,booking_com,,it,2026-02-18 10:00:00+00
+19,19,business,,,,,direct,,es,2026-02-20 14:00:00+00
+20,20,leisure,,,,,booking_com,,ko,2026-02-22 11:00:00+00
+21,21,event,,sports,futbol,couple,booking_com,We are attending the Nacional vs Millonarios match,es,2026-02-24 13:00:00+00
+22,22,leisure,,,,,direct,,en,2026-02-26 16:00:00+00
+23,23,business,,,,,booking_com,,es,2026-03-01 11:00:00+00
+24,24,leisure,,,,,booking_com,,es,2026-03-03 12:00:00+00
+25,25,leisure,,,,,expedia,,sv,2026-03-05 10:00:00+00
+26,26,event,,concert,,solo,booking_com,Attending Karol G concert at Movistar,es,2026-03-07 15:00:00+00
+27,27,leisure,,,,,booking_com,,ar,2026-03-09 11:00:00+00
+28,28,celebration,anniversary,,,,direct,Honeymoon suite if available,es,2026-03-11 13:00:00+00
+29,29,business,,,,,booking_com,,de,2026-03-13 12:00:00+00
+30,30,leisure,,,,,booking_com,,es,2026-03-15 10:00:00+00
+31,31,leisure,,,,,direct,,es,2026-03-17 11:00:00+00
+32,32,event,,concert,,couple,booking_com,Attending jazz festival downtown,en,2026-03-19 15:00:00+00
+33,33,visiting_family,,,,,booking_com,,es,2026-03-21 12:00:00+00
+34,34,leisure,,,,,booking_com,,es,2026-03-23 11:00:00+00
+35,35,event,,sports,futbol,friends,direct,Attending Millonarios home game,en,2026-03-25 14:00:00+00
+36,36,business,,,,,booking_com,,es,2026-03-27 11:00:00+00
+37,37,leisure,,,,,booking_com,,es,2026-03-29 13:00:00+00
+38,38,leisure,,,,,booking_com,,ja,2026-04-01 10:00:00+00
+39,39,celebration,birthday,,,,direct,Celebrating 30th birthday,es,2026-04-03 12:00:00+00
+40,40,business,,,,,booking_com,,en,2026-04-05 15:00:00+00
+41,41,leisure,,,,,booking_com,,es,2026-04-07 11:00:00+00
+42,42,celebration,anniversary,,,,direct,First anniversary trip,es,2026-04-09 13:00:00+00
+43,43,business,,,,,booking_com,,es,2026-04-11 11:00:00+00
+44,44,event,,sports,futbol,couple,booking_com,Copa Libertadores match,es,2026-04-13 12:00:00+00
+45,45,leisure,,,,,expedia,,es,2026-04-15 10:00:00+00
+46,46,visiting_family,,,,,booking_com,,es,2026-04-16 11:00:00+00
+47,47,business,,,,,direct,,es,2026-04-17 14:00:00+00
+48,48,event,,concert,,friends,booking_com,Latin music festival weekend,es,2026-04-18 12:00:00+00
+49,49,celebra
